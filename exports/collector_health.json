@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T16:02:03",
-  "pipeline_duration_ms": 52438,
+  "generated_at": "2026-12-04T17:02:02",
+  "pipeline_duration_ms": 52375,
   "summary": {
     "total": 8,
     "success": 6,
@@ -8,76 +8,76 @@
   },
   "collectors": [
     {
-      "collector": "panda_api",
-      "company": "Panda Remit",
-      "status": "success",
-      "rate": 0.921725,
-      "duration_ms": 675,
-      "message": "Saved Panda Remit = 0.921725",
-      "timestamp": "2026-12-04T16:01:12"
-    },
-    {
-      "collector": "cityexpress",
-      "company": "cityexpress",
-      "status": "failed",
-      "rate": null,
-      "duration_ms": 1999,
-      "message": "502 Server Error: Bad Gateway for url: https://exchange.city-remit.net/api/rates",
-      "timestamp": "2026-12-04T16:01:14"
-    },
-    {
       "collector": "yehey",
       "company": "yehey",
       "status": "failed",
       "rate": null,
-      "duration_ms": 8879,
+      "duration_ms": 11514,
       "message": "Invalid Yehey rate detected: 0.398",
-      "timestamp": "2026-12-04T16:01:23"
-    },
-    {
-      "collector": "sbi",
-      "company": "SBI Remit",
-      "status": "success",
-      "rate": 0.921,
-      "duration_ms": 22685,
-      "message": "Saved SBI Remit = 0.921",
-      "timestamp": "2026-12-04T16:01:46"
+      "timestamp": "2026-12-04T17:01:21"
     },
     {
       "collector": "wise",
       "company": "Wise",
       "status": "success",
-      "rate": 0.9254,
-      "duration_ms": 2215,
-      "message": "Saved Wise = 0.9254",
-      "timestamp": "2026-12-04T16:01:48"
-    },
-    {
-      "collector": "worldremit",
-      "company": "WorldRemit",
-      "status": "success",
-      "rate": 0.909,
-      "duration_ms": 420,
-      "message": "Saved WorldRemit = 0.909",
-      "timestamp": "2026-12-04T16:01:48"
+      "rate": 0.9242,
+      "duration_ms": 1543,
+      "message": "Saved Wise = 0.9242",
+      "timestamp": "2026-12-04T17:01:23"
     },
     {
       "collector": "jrf",
       "company": "Japan Remit Finance",
       "status": "success",
       "rate": 0.916,
-      "duration_ms": 3125,
+      "duration_ms": 2625,
       "message": "Saved Japan Remit Finance = 0.916",
-      "timestamp": "2026-12-04T16:01:51"
+      "timestamp": "2026-12-04T17:01:26"
+    },
+    {
+      "collector": "panda_api",
+      "company": "Panda Remit",
+      "status": "success",
+      "rate": 0.920599,
+      "duration_ms": 838,
+      "message": "Saved Panda Remit = 0.920599",
+      "timestamp": "2026-12-04T17:01:26"
+    },
+    {
+      "collector": "cityexpress",
+      "company": "cityexpress",
+      "status": "failed",
+      "rate": null,
+      "duration_ms": 2122,
+      "message": "502 Server Error: Bad Gateway for url: https://exchange.city-remit.net/api/rates",
+      "timestamp": "2026-12-04T17:01:29"
+    },
+    {
+      "collector": "sbi",
+      "company": "SBI Remit",
+      "status": "success",
+      "rate": 0.921,
+      "duration_ms": 23000,
+      "message": "Saved SBI Remit = 0.921",
+      "timestamp": "2026-12-04T17:01:52"
+    },
+    {
+      "collector": "worldremit",
+      "company": "WorldRemit",
+      "status": "success",
+      "rate": 0.908,
+      "duration_ms": 382,
+      "message": "Saved WorldRemit = 0.908",
+      "timestamp": "2026-12-04T17:01:52"
     },
     {
       "collector": "payforex",
       "company": "PayForex",
       "status": "success",
       "rate": 0.917235,
-      "duration_ms": 11314,
+      "duration_ms": 9863,
       "message": "Saved PayForex = 0.917235",
-      "timestamp": "2026-12-04T16:02:03"
+      "timestamp": "2026-12-04T17:02:02"
     }
   ]
 }
