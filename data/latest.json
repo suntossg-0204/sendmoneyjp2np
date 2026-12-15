@@ -1,21 +1,21 @@
 {
     "Wise": {
-        "id": 34993,
+        "id": 34997,
         "company_id": null,
         "company_name": "Wise",
-        "rate": 0.9111,
+        "rate": 0.9113,
         "currency_pair": "JPY-NPR",
         "service_fee": 0,
         "atm_fee": 0,
         "deposit_method": "Online",
         "source_url": "https://wise.com/gb/currency-converter/jpy-to-npr-rate",
-        "collected_at": "2026-12-15T14:02:26",
+        "collected_at": "2026-12-15T15:01:14",
         "metadata": {},
-        "rate_last_changed": "2026-12-15T14:02:26",
-        "received_npr": 91110.0,
+        "rate_last_changed": "2026-12-15T15:01:14",
+        "received_npr": 91130.0,
         "health_status": "success",
-        "collector_message": "Saved Wise = 0.9111",
-        "collector_duration_ms": 2115,
+        "collector_message": "Saved Wise = 0.9113",
+        "collector_duration_ms": 1644,
         "rate_status": "fresh"
     },
     "SBI Remit": {
@@ -43,75 +43,42 @@
         "collector_duration_ms": null
     },
     "Panda Remit": {
-        "id": 34991,
+        "id": 34998,
         "company_id": null,
         "company_name": "Panda Remit",
-        "rate": 0.908368,
+        "rate": 0.908527,
         "currency_pair": "JPY-NPR",
         "service_fee": 400,
         "atm_fee": 0,
         "deposit_method": "Online",
         "source_url": "https://prod.pandaremit.com/pricing/rate/JPY/NPR",
-        "collected_at": "2026-12-15T14:01:10",
+        "collected_at": "2026-12-15T15:01:32",
         "metadata": {
             "name": "",
             "target": "NPR",
             "code": "JPY",
-            "huiIn": "0.90473100",
-            "huiOut": "0.90836800",
-            "zheSuan": "0.90927739",
+            "huiIn": "0.90488900",
+            "huiOut": "0.90852700",
+            "zheSuan": "0.90943691",
             "weight": 0,
-            "bbgRate": "0.90927739",
-            "bbgAskRate": "0.91402527",
-            "recentAvgRate": "0.90881744",
+            "bbgRate": "0.90943691",
+            "bbgAskRate": "0.91418562",
+            "recentAvgRate": "0.90871927",
             "breakerSwitch": 0,
-            "batchId": "FX202612151300308b124658",
-            "pandaRate": "0.90836800",
+            "batchId": "FX20261215140030b948e2e0",
+            "pandaRate": "0.90852700",
             "promoteThreshold": 0,
-            "compareRate": "-0.01%"
+            "compareRate": "+0.01%"
         },
-        "rate_last_changed": "2026-12-15T14:01:10",
-        "received_npr": 90473.45,
+        "rate_last_changed": "2026-12-15T15:01:32",
+        "received_npr": 90489.29,
         "health_status": "success",
-        "collector_message": "Saved Panda Remit = 0.908368",
-        "collector_duration_ms": 1033,
-        "rate_status": "fresh"
-    },
-    "City Express": {
-        "id": 34992,
-        "company_id": null,
-        "company_name": "City Express",
-        "rate": 0.903,
-        "currency_pair": "JPY-NPR",
-        "service_fee": 0,
-        "atm_fee": 0,
-        "deposit_method": "Online",
-        "source_url": "https://exchange.city-remit.net/api/rates",
-        "collected_at": "2026-12-15T14:01:11",
-        "metadata": {
-            "updated_at": "2026-12-15T04:56:43.060Z",
-            "normal_rate": {
-                "name": "NEPAL",
-                "iso2": "np",
-                "currency": "NPR",
-                "rate": 0.903
-            },
-            "golden_rate": {
-                "name": "GOLDENRATE",
-                "iso2": "np",
-                "currency": "NPR",
-                "rate": 0.91
-            }
-        },
-        "rate_last_changed": "2026-12-15T12:01:16",
-        "received_npr": 90300.0,
-        "health_status": "success",
-        "collector_message": "Saved City Express = 0.903",
-        "collector_duration_ms": 1121,
+        "collector_message": "Saved Panda Remit = 0.908527",
+        "collector_duration_ms": 894,
         "rate_status": "fresh"
     },
     "PayForex": {
-        "id": 34996,
+        "id": 35001,
         "company_id": null,
         "company_name": "PayForex",
         "rate": 0.90189,
@@ -120,7 +87,7 @@
         "atm_fee": 0,
         "deposit_method": "Online",
         "source_url": "https://www.payforex.net/remittance/simulator?ctry=Nepal",
-        "collected_at": "2026-12-15T14:02:40",
+        "collected_at": "2026-12-15T15:02:48",
         "metadata": {
             "method": "simulator page",
             "matched_text": "1 JPY = 0.901890 NPR"
@@ -129,7 +96,40 @@
         "received_npr": 90189.0,
         "health_status": "success",
         "collector_message": "Saved PayForex = 0.90189",
-        "collector_duration_ms": 10518,
+        "collector_duration_ms": 10933,
+        "rate_status": "fresh"
+    },
+    "City Express": {
+        "id": 34999,
+        "company_id": null,
+        "company_name": "City Express",
+        "rate": 0.901,
+        "currency_pair": "JPY-NPR",
+        "service_fee": 0,
+        "atm_fee": 0,
+        "deposit_method": "Online",
+        "source_url": "https://exchange.city-remit.net/api/rates",
+        "collected_at": "2026-12-15T15:01:33",
+        "metadata": {
+            "updated_at": "2026-12-15T05:56:43.064Z",
+            "normal_rate": {
+                "name": "NEPAL",
+                "iso2": "np",
+                "currency": "NPR",
+                "rate": 0.901
+            },
+            "golden_rate": {
+                "name": "GOLDENRATE",
+                "iso2": "np",
+                "currency": "NPR",
+                "rate": 0.9071
+            }
+        },
+        "rate_last_changed": "2026-12-15T15:01:33",
+        "received_npr": 90100.0,
+        "health_status": "success",
+        "collector_message": "Saved City Express = 0.901",
+        "collector_duration_ms": 1115,
         "rate_status": "fresh"
     },
     "Japan Remit Finance": {
@@ -149,29 +149,29 @@
         },
         "rate_last_changed": "2026-12-15T13:02:26",
         "received_npr": 89191.75,
-        "health_status": "success",
-        "collector_message": "Saved Japan Remit Finance = 0.9055",
-        "collector_duration_ms": 3494,
-        "rate_status": "fresh"
+        "health_status": "unknown",
+        "rate_status": "unknown",
+        "collector_message": null,
+        "collector_duration_ms": null
     },
     "WorldRemit": {
-        "id": 34994,
+        "id": 35000,
         "company_id": null,
         "company_name": "WorldRemit",
-        "rate": 0.893,
+        "rate": 0.8927,
         "currency_pair": "JPY-NPR",
         "service_fee": 200,
         "atm_fee": 0,
         "deposit_method": "Online",
         "source_url": "https://api.worldremit.com/graphql",
-        "collected_at": "2026-12-15T14:02:26",
+        "collected_at": "2026-12-15T15:02:37",
         "metadata": {
             "send": {
                 "amount": 100000,
                 "currency": "JPY"
             },
             "receive": {
-                "amount": 89300,
+                "amount": 89271,
                 "currency": "NPR"
             },
             "fee": {
@@ -183,11 +183,11 @@
             },
             "total_to_pay": 100200
         },
-        "rate_last_changed": "2026-12-15T14:02:26",
-        "received_npr": 89121.4,
+        "rate_last_changed": "2026-12-15T15:02:37",
+        "received_npr": 89091.46,
         "health_status": "success",
-        "collector_message": "Saved WorldRemit = 0.893",
-        "collector_duration_ms": 314,
+        "collector_message": "Saved WorldRemit = 0.8927",
+        "collector_duration_ms": 432,
         "rate_status": "fresh"
     }
 }
