@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T18:02:39",
-  "pipeline_duration_ms": 92475,
+  "generated_at": "2026-12-16T19:02:35",
+  "pipeline_duration_ms": 91041,
   "summary": {
     "total": 8,
     "success": 6,
@@ -8,76 +8,76 @@
   },
   "collectors": [
     {
-      "collector": "panda_api",
-      "company": "Panda Remit",
-      "status": "success",
-      "rate": 0.906894,
-      "duration_ms": 749,
-      "message": "Saved Panda Remit = 0.906894",
-      "timestamp": "2026-12-16T18:01:08"
-    },
-    {
-      "collector": "cityexpress",
-      "company": "City Express",
-      "status": "success",
-      "rate": 0.901,
-      "duration_ms": 1074,
-      "message": "Saved City Express = 0.901",
-      "timestamp": "2026-12-16T18:01:09"
-    },
-    {
       "collector": "yehey",
       "company": "yehey",
       "status": "failed",
       "rate": null,
-      "duration_ms": 9009,
+      "duration_ms": 9105,
       "message": "Invalid Yehey rate detected: 0.395",
-      "timestamp": "2026-12-16T18:01:18"
-    },
-    {
-      "collector": "sbi",
-      "company": "sbi",
-      "status": "failed",
-      "rate": null,
-      "duration_ms": 63774,
-      "message": "Locator.select_option: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator(\"select\").nth(1)\n",
-      "timestamp": "2026-12-16T18:02:22"
+      "timestamp": "2026-12-16T19:01:13"
     },
     {
       "collector": "wise",
       "company": "Wise",
       "status": "success",
       "rate": 0.9094,
-      "duration_ms": 2162,
+      "duration_ms": 1434,
       "message": "Saved Wise = 0.9094",
-      "timestamp": "2026-12-16T18:02:24"
-    },
-    {
-      "collector": "worldremit",
-      "company": "WorldRemit",
-      "status": "success",
-      "rate": 0.8921,
-      "duration_ms": 380,
-      "message": "Saved WorldRemit = 0.8921",
-      "timestamp": "2026-12-16T18:02:24"
+      "timestamp": "2026-12-16T19:01:15"
     },
     {
       "collector": "jrf",
       "company": "Japan Remit Finance",
       "status": "success",
       "rate": 0.903,
-      "duration_ms": 2949,
+      "duration_ms": 3445,
       "message": "Saved Japan Remit Finance = 0.903",
-      "timestamp": "2026-12-16T18:02:27"
+      "timestamp": "2026-12-16T19:01:18"
+    },
+    {
+      "collector": "panda_api",
+      "company": "Panda Remit",
+      "status": "success",
+      "rate": 0.906923,
+      "duration_ms": 628,
+      "message": "Saved Panda Remit = 0.906923",
+      "timestamp": "2026-12-16T19:01:19"
+    },
+    {
+      "collector": "cityexpress",
+      "company": "City Express",
+      "status": "success",
+      "rate": 0.901,
+      "duration_ms": 1087,
+      "message": "Saved City Express = 0.901",
+      "timestamp": "2026-12-16T19:01:20"
+    },
+    {
+      "collector": "sbi",
+      "company": "sbi",
+      "status": "failed",
+      "rate": null,
+      "duration_ms": 63598,
+      "message": "Locator.select_option: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator(\"select\").nth(1)\n",
+      "timestamp": "2026-12-16T19:02:23"
+    },
+    {
+      "collector": "worldremit",
+      "company": "WorldRemit",
+      "status": "success",
+      "rate": 0.8922,
+      "duration_ms": 269,
+      "message": "Saved WorldRemit = 0.8922",
+      "timestamp": "2026-12-16T19:02:24"
     },
     {
       "collector": "payforex",
       "company": "PayForex",
       "status": "success",
       "rate": 0.902385,
-      "duration_ms": 11851,
+      "duration_ms": 11202,
       "message": "Saved PayForex = 0.902385",
-      "timestamp": "2026-12-16T18:02:39"
+      "timestamp": "2026-12-16T19:02:35"
     }
   ]
 }
