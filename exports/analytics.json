@@ -1,27 +1,27 @@
 {
-    "last_updated": "2026-12-30T13:02:39",
+    "last_updated": "2026-12-30T14:02:35",
     "target_npr": 100000,
     "deposit_method": "bank_transfer",
     "best_by_total_cost": {
         "company": "Wise",
-        "required_jpy": 109543,
-        "rate": 0.9213,
+        "required_jpy": 109331,
+        "rate": 0.9231,
         "service_fee": 1000,
         "deposit_fee": 0
     },
     "best_by_rate": {
         "company": "Wise",
-        "rate": 0.9213
+        "rate": 0.9231
     },
     "lowest_by_rate": {
         "company": "WorldRemit",
-        "rate": 0.904
+        "rate": 0.9041
     },
     "market": {
-        "average_rate": 0.912649,
-        "highest_rate": 0.9213,
-        "lowest_rate": 0.904,
-        "rate_spread": 0.0173,
+        "average_rate": 0.913168,
+        "highest_rate": 0.9231,
+        "lowest_rate": 0.9041,
+        "rate_spread": 0.019,
         "provider_count": 7
     },
     "historical_market": {
@@ -29,29 +29,29 @@
         "7_day": {
             "calendar_days": 7,
             "sample_days": 7,
-            "average_best_rate": 0.919857,
-            "highest_best_rate": 0.9222,
+            "average_best_rate": 0.920114,
+            "highest_best_rate": 0.9231,
             "lowest_best_rate": 0.9189,
-            "current_vs_average_pct": 0.157,
-            "is_current_period_high": false,
+            "current_vs_average_pct": 0.324,
+            "is_current_period_high": true,
             "is_current_period_low": false
         },
         "30_day": {
             "calendar_days": 30,
             "sample_days": 30,
-            "average_best_rate": 0.920417,
+            "average_best_rate": 0.920477,
             "highest_best_rate": 0.9305,
             "lowest_best_rate": 0.9102,
-            "current_vs_average_pct": 0.096,
+            "current_vs_average_pct": 0.285,
             "is_current_period_high": false,
             "is_current_period_low": false
         }
     },
     "market_intelligence": {
-        "position": "average",
-        "recommendation": "neutral",
-        "headline": "Market conditions are stable",
-        "message": "The current best rate is close to the recent average.",
+        "position": "above_average",
+        "recommendation": "favorable",
+        "headline": "Rates are above average",
+        "message": "The current best rate is 0.28% above the recent average.",
         "reference_window": "30_day",
         "sample_days": 30
     },
