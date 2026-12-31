@@ -1,27 +1,27 @@
 {
-    "last_updated": "2026-12-31T12:02:46",
+    "last_updated": "2026-12-31T13:02:48",
     "target_npr": 100000,
     "deposit_method": "bank_transfer",
     "best_by_total_cost": {
         "company": "Wise",
-        "required_jpy": 109331,
-        "rate": 0.9231,
+        "required_jpy": 109144,
+        "rate": 0.9247,
         "service_fee": 1000,
         "deposit_fee": 0
     },
     "best_by_rate": {
         "company": "Wise",
-        "rate": 0.9231
+        "rate": 0.9247
     },
     "lowest_by_rate": {
         "company": "PayForex",
         "rate": 0.903854
     },
     "market": {
-        "average_rate": 0.912532,
-        "highest_rate": 0.9231,
+        "average_rate": 0.912938,
+        "highest_rate": 0.9247,
         "lowest_rate": 0.903854,
-        "rate_spread": 0.019246,
+        "rate_spread": 0.020846,
         "provider_count": 7
     },
     "historical_market": {
@@ -29,20 +29,20 @@
         "7_day": {
             "calendar_days": 7,
             "sample_days": 7,
-            "average_best_rate": 0.9208,
-            "highest_best_rate": 0.9237,
+            "average_best_rate": 0.920943,
+            "highest_best_rate": 0.9247,
             "lowest_best_rate": 0.9189,
-            "current_vs_average_pct": 0.25,
-            "is_current_period_high": false,
+            "current_vs_average_pct": 0.408,
+            "is_current_period_high": true,
             "is_current_period_low": false
         },
         "30_day": {
             "calendar_days": 30,
             "sample_days": 30,
-            "average_best_rate": 0.92025,
+            "average_best_rate": 0.920283,
             "highest_best_rate": 0.9291,
             "lowest_best_rate": 0.9102,
-            "current_vs_average_pct": 0.31,
+            "current_vs_average_pct": 0.48,
             "is_current_period_high": false,
             "is_current_period_low": false
         }
@@ -51,7 +51,7 @@
         "position": "above_average",
         "recommendation": "favorable",
         "headline": "Rates are above average",
-        "message": "The current best rate is 0.31% above the recent average.",
+        "message": "The current best rate is 0.48% above the recent average.",
         "reference_window": "30_day",
         "sample_days": 30
     },
